@@ -6,6 +6,31 @@
         <description>Versiones de Leviatán</description>
         <language>es</language>
         <item>
+            <title>0.11.4</title>
+            <pubDate>Sun, 29 Nov 2026 14:31:00 +0000</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>0.11.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Novedades</h3>
+<ul>
+<li>La fila «Tus cambios» del grafo tiene un botón «Guardar todo en stash» para guardar en un paso todos los cambios locales.</li>
+</ul>
+<h3>Seguridad</h3>
+<ul>
+<li>Antes de leer un repositorio, Leviatán revisa su configuración local (ayudantes de credenciales, <code>sshCommand</code>, filtros, <code>textconv</code>, <code>gpg.program</code>…). Si encuentra entradas que podrían ejecutar comandos, pide confirmación y no lee nada hasta que la des. Git nunca usa <code>core.fsmonitor</code>, el protocolo <code>ext::</code> ni diffs externos.</li>
+<li>Las peticiones a GitHub, GitLab y OAuth ya no guardan respuestas en caché ni cookies, y solo siguen redirecciones dentro del mismo servidor.</li>
+<li>Guardar un token en el Llavero lo actualiza en su sitio: un fallo a mitad ya no puede dejar la cuenta sin token.</li>
+</ul>
+<h3>Correcciones</h3>
+<ul>
+<li>Clonar, fetch, pull y push ya no se cortan a los 5 minutos en repositorios grandes: solo se detienen tras 5 minutos sin ninguna salida. Pull muestra su progreso.</li>
+<li>Si un listado de la cuenta llega incompleto, la hoja de clonado lo indica.</li>
+<li>Los datos guardados que esta versión no sabe leer (por ejemplo, de una versión más nueva) se conservan en lugar de borrarse.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/tavodev/leviatan-releases/releases/download/v0.11.4/Leviatan-0.11.4.zip" length="30007723" type="application/octet-stream" sparkle:edSignature="K1Sr1aOn8z6aPa5w/aZN8xZ90KHeHMYFl07TbRrSWnzmOi5kI3qnvhtLsSub6qLC2qhwtKVj0u94rkXtrU7ZBw=="/>
+        </item>
+        <item>
             <title>0.11.3</title>
             <pubDate>Fri, 20 Nov 2026 06:35:32 +0000</pubDate>
             <sparkle:version>21</sparkle:version>

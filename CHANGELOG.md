@@ -6,6 +6,24 @@ Los cambios relevantes de cada versión de Leviatán. El formato sigue [Keep a C
 
 ## [Sin publicar]
 
+## [0.11.4] - 2026-11-29
+
+### Novedades
+
+- La fila «Tus cambios» del grafo tiene un botón «Guardar todo en stash» para guardar en un paso todos los cambios locales.
+
+### Seguridad
+
+- Antes de leer un repositorio, Leviatán revisa su configuración local (ayudantes de credenciales, `sshCommand`, filtros, `textconv`, `gpg.program`…). Si encuentra entradas que podrían ejecutar comandos, pide confirmación y no lee nada hasta que la des. Git nunca usa `core.fsmonitor`, el protocolo `ext::` ni diffs externos.
+- Las peticiones a GitHub, GitLab y OAuth ya no guardan respuestas en caché ni cookies, y solo siguen redirecciones dentro del mismo servidor.
+- Guardar un token en el Llavero lo actualiza en su sitio: un fallo a mitad ya no puede dejar la cuenta sin token.
+
+### Correcciones
+
+- Clonar, fetch, pull y push ya no se cortan a los 5 minutos en repositorios grandes: solo se detienen tras 5 minutos sin ninguna salida. Pull muestra su progreso.
+- Si un listado de la cuenta llega incompleto, la hoja de clonado lo indica.
+- Los datos guardados que esta versión no sabe leer (por ejemplo, de una versión más nueva) se conservan en lugar de borrarse.
+
 ## [0.11.3] - 2026-11-20
 
 ### Interfaz
