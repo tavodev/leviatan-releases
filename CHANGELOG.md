@@ -6,6 +6,30 @@ Los cambios relevantes de cada versión de Leviatán. El formato sigue [Keep a C
 
 ## [Sin publicar]
 
+## [0.12.0] - 2026-12-02
+
+### Novedades
+
+- Los cambios en archivos Markdown se pueden leer en una vista previa renderizada, con acceso al diff unificado.
+
+### Interfaz
+
+- Historial, Cambios e Issues reorganizan sus controles y dan más espacio al contenido. En ventanas estrechas, el detalle del commit se abre sobre el grafo y el grafo conserva su posición.
+- Las pestañas de repositorio ocupan su propia fila y muestran el nombre completo. Si no caben, la fila se puede desplazar horizontalmente.
+- Ajustes agrupa sus categorías en una barra lateral. Las hojas de fusión, restablecimiento y recuperación de commits explican el alcance de cada acción antes de ejecutarla.
+
+### Rendimiento
+
+- El grafo construye sus filas más rápido y calcula el resaltado del primer padre solo para el tramo visible.
+- Refrescar repositorios grandes requiere menos trabajo de Git. Si el repositorio está limpio o solo hay archivos sin seguimiento, no calcula los recuentos de líneas.
+- Los diffs grandes se analizan más rápido. La vista previa de una PR limita la lectura del parche al primer megabyte y conserva la lista completa de archivos.
+- Confirmar un descarte masivo ya no recorre toda la lista por cada archivo. Los cambios se siguen validando antes de descartarlos y las rutas se pasan literalmente a Git.
+
+### Correcciones
+
+- «Fetch All» sigue con los demás remotos aunque falle uno y al final informa qué remoto tuvo problemas.
+- La preparación parcial de un diff conserva las terminaciones CRLF y las marcas Unicode combinantes al principio de una línea.
+
 ## [0.11.4] - 2026-11-29
 
 ### Novedades
