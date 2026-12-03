@@ -6,6 +6,12 @@ Los cambios relevantes de cada versión de Leviatán. El formato sigue [Keep a C
 
 ## [Sin publicar]
 
+## [0.12.1] - 2026-12-03
+
+### Correcciones
+
+- Conservar el marco de la ventana al cerrarla y abrirla
+
 ## [0.12.0] - 2026-12-02
 
 ### Novedades

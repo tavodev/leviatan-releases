@@ -6,6 +6,19 @@
         <description>Versiones de Leviatán</description>
         <language>es</language>
         <item>
+            <title>0.12.1</title>
+            <pubDate>Thu, 03 Dec 2026 19:05:23 +0000</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>0.12.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Correcciones</h3>
+<ul>
+<li>Conservar el marco de la ventana al cerrarla y abrirla</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/tavodev/leviatan-releases/releases/download/v0.12.1/Leviatan-0.12.1.zip" length="30299387" type="application/octet-stream" sparkle:edSignature="lh9ltwNKOVw9zSkUUvWhhFvVYeu1VazQ691xDQo7gTL83t5XjRZA2nEi/wSJxys3Kq9oDfrtwnoLZjYMXOulBw=="/>
+        </item>
+        <item>
             <title>0.12.0</title>
             <pubDate>Wed, 02 Dec 2026 19:44:35 +0000</pubDate>
             <sparkle:version>23</sparkle:version>
