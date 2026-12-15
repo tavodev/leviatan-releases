@@ -6,6 +6,25 @@ Los cambios relevantes de cada versión de Leviatán. El formato sigue [Keep a C
 
 ## [Sin publicar]
 
+## [0.13.0] - 2026-12-15
+
+### Rendimiento
+
+- Los diffs largos ya no pueden congelar la app al desplazarse. Cada fila tiene una altura calculada de antemano y solo se dibuja lo que está cerca de la pantalla. En diffs de miles de líneas, los saltos con la búsqueda o el minimapa son varias veces más rápidos.
+- Las listas largas (issues, comparación de ramas, historial, blame, tags, stashes, ramas, limpieza de ramas, plan de rebase, conflictos y reflog, entre otras) abren y se desplazan con fluidez con miles de elementos, sin riesgo de congelarse.
+- La vista previa Markdown de un archivo con miles de bloques aparece en menos de medio segundo y usa una fracción de la memoria. El resto del documento se prepara en segundo plano, con un indicador al final.
+
+### Interfaz
+
+- En las listas, los títulos, rutas y mensajes muy largos se recortan a una o dos líneas. El texto completo aparece en la ayuda emergente o en el detalle.
+- La hoja de clonado y el acceso rápido a repositorios mantienen fija arriba la cabecera de cada sección.
+- El editor de conflictos dibuja el texto de cada lado y de la base con el mismo motor que el editor, así que cambian ligeramente los cortes de línea y el espaciado.
+- Con el ajuste de líneas activado, el diff decide dónde partir las líneas largas y muestra los tabuladores como cuatro espacios.
+
+### Correcciones
+
+- Al cambiar de repositorio, la detección de cambios vuelve a leer siempre qué archivos ignora Git, en lugar de quedarse con una lectura pendiente del repositorio anterior.
+
 ## [0.12.1] - 2026-12-03
 
 ### Correcciones

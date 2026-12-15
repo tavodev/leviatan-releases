@@ -6,6 +6,32 @@
         <description>Versiones de Leviatán</description>
         <language>es</language>
         <item>
+            <title>0.13.0</title>
+            <pubDate>Tue, 15 Dec 2026 15:09:57 +0000</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Rendimiento</h3>
+<ul>
+<li>Los diffs largos ya no pueden congelar la app al desplazarse. Cada fila tiene una altura calculada de antemano y solo se dibuja lo que está cerca de la pantalla. En diffs de miles de líneas, los saltos con la búsqueda o el minimapa son varias veces más rápidos.</li>
+<li>Las listas largas (issues, comparación de ramas, historial, blame, tags, stashes, ramas, limpieza de ramas, plan de rebase, conflictos y reflog, entre otras) abren y se desplazan con fluidez con miles de elementos, sin riesgo de congelarse.</li>
+<li>La vista previa Markdown de un archivo con miles de bloques aparece en menos de medio segundo y usa una fracción de la memoria. El resto del documento se prepara en segundo plano, con un indicador al final.</li>
+</ul>
+<h3>Interfaz</h3>
+<ul>
+<li>En las listas, los títulos, rutas y mensajes muy largos se recortan a una o dos líneas. El texto completo aparece en la ayuda emergente o en el detalle.</li>
+<li>La hoja de clonado y el acceso rápido a repositorios mantienen fija arriba la cabecera de cada sección.</li>
+<li>El editor de conflictos dibuja el texto de cada lado y de la base con el mismo motor que el editor, así que cambian ligeramente los cortes de línea y el espaciado.</li>
+<li>Con el ajuste de líneas activado, el diff decide dónde partir las líneas largas y muestra los tabuladores como cuatro espacios.</li>
+</ul>
+<h3>Correcciones</h3>
+<ul>
+<li>Al cambiar de repositorio, la detección de cambios vuelve a leer siempre qué archivos ignora Git, en lugar de quedarse con una lectura pendiente del repositorio anterior.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/tavodev/leviatan-releases/releases/download/v0.13.0/Leviatan-0.13.0.zip" length="30793734" type="application/octet-stream" sparkle:edSignature="oRkzxrwCZZT1jy2h4gzPiYJCRcgRV0TvyakPv1FhH+iNu+oueAkFoj93qrVTmC708l9l4mazPFrItWQqnxU7Aw=="/>
+        </item>
+        <item>
             <title>0.12.1</title>
             <pubDate>Thu, 03 Dec 2026 19:05:23 +0000</pubDate>
             <sparkle:version>24</sparkle:version>
