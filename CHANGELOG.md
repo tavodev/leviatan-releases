@@ -6,6 +6,31 @@ Los cambios relevantes de cada versión de Leviatán. El formato sigue [Keep a C
 
 ## [Sin publicar]
 
+## [0.14.0] - 2026-12-21
+
+### Novedades
+
+- La ficha de un issue muestra sus comentarios de GitHub o GitLab, hasta los 100 primeros. Son de solo lectura: para responder se abre el navegador.
+- La lista de issues se filtra con un clic: «Todos», «Míos» (los asignados a tu cuenta) y «Con rama» (los que ya tienen una rama local), cada uno con su recuento.
+- Un único botón destacado propone el siguiente paso de cada issue: crear la rama, cambiar a ella o crear la solicitud que lo cierra.
+
+### Interfaz
+
+- Issues se ha rediseñado. Cada fila ocupa menos y muestra el tiempo transcurrido, las etiquetas, los comentarios, la rama y el responsable.
+- La rama, las solicitudes, los responsables, las etiquetas, las tareas y las fechas de un issue están siempre a la vista, al lado del texto o bajo el título en ventanas estrechas.
+- Al entrar en Issues, las flechas recorren la lista. `⌘F` busca y `Escape` sale primero del modo lectura.
+- En la descripción y los comentarios se puede seleccionar texto de varios párrafos seguidos, y las tablas se ajustan al ancho disponible.
+- El código en línea del Markdown se muestra sobre un fondo tenue y ya no parece un enlace.
+
+### Rendimiento
+
+- Abrir issues largos y pasar de uno a otro ya no congela la app. El texto se prepara en segundo plano y solo se dibuja lo que está cerca de la pantalla.
+- Los textos traducidos de la interfaz se leen de un formato más rápido.
+
+### Seguridad
+
+- Los enlaces de la descripción y los comentarios de un issue solo se abren si son web o de correo.
+
 ## [0.13.0] - 2026-12-15
 
 ### Rendimiento

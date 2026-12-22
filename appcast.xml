@@ -6,6 +6,38 @@
         <description>Versiones de Leviatán</description>
         <language>es</language>
         <item>
+            <title>0.14.0</title>
+            <pubDate>Tue, 22 Dec 2026 04:34:18 +0000</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Novedades</h3>
+<ul>
+<li>La ficha de un issue muestra sus comentarios de GitHub o GitLab, hasta los 100 primeros. Son de solo lectura: para responder se abre el navegador.</li>
+<li>La lista de issues se filtra con un clic: «Todos», «Míos» (los asignados a tu cuenta) y «Con rama» (los que ya tienen una rama local), cada uno con su recuento.</li>
+<li>Un único botón destacado propone el siguiente paso de cada issue: crear la rama, cambiar a ella o crear la solicitud que lo cierra.</li>
+</ul>
+<h3>Interfaz</h3>
+<ul>
+<li>Issues se ha rediseñado. Cada fila ocupa menos y muestra el tiempo transcurrido, las etiquetas, los comentarios, la rama y el responsable.</li>
+<li>La rama, las solicitudes, los responsables, las etiquetas, las tareas y las fechas de un issue están siempre a la vista, al lado del texto o bajo el título en ventanas estrechas.</li>
+<li>Al entrar en Issues, las flechas recorren la lista. <code>⌘F</code> busca y <code>Escape</code> sale primero del modo lectura.</li>
+<li>En la descripción y los comentarios se puede seleccionar texto de varios párrafos seguidos, y las tablas se ajustan al ancho disponible.</li>
+<li>El código en línea del Markdown se muestra sobre un fondo tenue y ya no parece un enlace.</li>
+</ul>
+<h3>Rendimiento</h3>
+<ul>
+<li>Abrir issues largos y pasar de uno a otro ya no congela la app. El texto se prepara en segundo plano y solo se dibuja lo que está cerca de la pantalla.</li>
+<li>Los textos traducidos de la interfaz se leen de un formato más rápido.</li>
+</ul>
+<h3>Seguridad</h3>
+<ul>
+<li>Los enlaces de la descripción y los comentarios de un issue solo se abren si son web o de correo.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/tavodev/leviatan-releases/releases/download/v0.14.0/Leviatan-0.14.0.zip" length="31167758" type="application/octet-stream" sparkle:edSignature="rufxlL8UCx4cugX78lV3j0MtDZrMGQkCvFzu6PoTYCXZ3/33w31cXQ8NO10BgbOAO0nk43Uapv/JG2wqNm1FAQ=="/>
+        </item>
+        <item>
             <title>0.13.0</title>
             <pubDate>Tue, 15 Dec 2026 15:09:57 +0000</pubDate>
             <sparkle:version>25</sparkle:version>
