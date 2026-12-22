@@ -6,6 +6,31 @@ Los cambios relevantes de cada versión de Leviatán. El formato sigue [Keep a C
 
 ## [Sin publicar]
 
+## [0.15.0] - 2026-12-22
+
+### Interfaz
+
+- Los cambios de carril del grafo se dibujan como un tramo horizontal en la fila del commit y una esquina redondeada, en lugar de una curva en S.
+- Al dejar el puntero sobre un nodo o una etiqueta de rama, su recorrido queda encendido, desde la punta hasta donde se separó, y el resto se atenúa. Se desactiva en las opciones de presentación del grafo («Resaltar la rama bajo el puntero»).
+- El historial separa con una línea hoy, ayer, cada día de la última semana y cada mes anterior. La columna Cuándo muestra la hora, «Ayer», el día de la semana o la fecha en lugar del tiempo relativo, y la ayuda da la fecha completa.
+- Las solicitudes abiertas muestran el estado de su CI (✓ correcta, ✕ con fallos, ● en curso) en la etiqueta de la rama del grafo y en la barra lateral. Se lee con una sola consulta y, mientras haya alguna en curso y la app esté activa, se repite cada minuto hasta 30 veces.
+- Colores propios en tema claro y oscuro: barra, paneles, pestañas, grafo, texto y campos tienen cada uno su nivel, y el grafo lleva un degradado fijo. Los colores de Git en claro se oscurecen ligeramente para leerse sobre las nuevas superficies.
+- La barra de herramientas muestra todas las acciones de Git, con el nombre bajo el símbolo cuando hay ancho. «Aplicar» sustituye al icono sin nombre de Pop. Si habías personalizado la barra, vuelve a su disposición por defecto.
+- Historial, Cambios, Issues y el detalle del commit pasan al final de la fila de pestañas, y la tarjeta de la rama actual de la barra lateral sirve para cambiar de rama. Hay una fila menos sobre el grafo.
+- «Tus cambios» se revisa sin salir del historial: el grafo sigue a la vista y los archivos y el formulario de commit aparecen en el panel derecho. El espacio Cambios se conserva como modo de revisión a toda la altura.
+- El diff de un archivo se abre debajo del grafo. El divisor se arrastra, un botón lo amplía a toda la altura y la aplicación recuerda ambas cosas.
+- Un repositorio limpio se abre en su commit más reciente y, al confirmar el último cambio, queda seleccionado el commit nuevo.
+- El grafo destaca la rama actual: su línea es más gruesa y sus filas llevan una banda de color más intensa. Las demás ramas tienen una banda más suave de su propio color.
+- Los nodos muestran al autor. Si varios commits seguidos de una rama son de la misma persona, solo el primero lleva su avatar.
+- Los commits que aún no están en el remoto se marcan con «Por publicar».
+- La descripción del commit aparece en gris detrás del asunto cuando hay sitio.
+- Las etiquetas de ramas y stashes van rellenas con el color de su rama, y «Tus cambios» resume los archivos con símbolos y números.
+- Las filas del historial son más compactas y la columna Autor empieza oculta. Se puede volver a mostrar en Ajustes › Grafo; la ayuda emergente del commit también indica autor y fecha.
+
+### Correcciones
+
+- La línea punteada ya no entra en el círculo de «Tus cambios» ni en el de los stashes, y la línea entre la etiqueta y el commit no cambia de grosor.
+
 ## [0.14.0] - 2026-12-21
 
 ### Novedades

@@ -6,6 +6,38 @@
         <description>Versiones de Leviatán</description>
         <language>es</language>
         <item>
+            <title>0.15.0</title>
+            <pubDate>Tue, 22 Dec 2026 19:19:04 +0000</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>0.15.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Interfaz</h3>
+<ul>
+<li>Los cambios de carril del grafo se dibujan como un tramo horizontal en la fila del commit y una esquina redondeada, en lugar de una curva en S.</li>
+<li>Al dejar el puntero sobre un nodo o una etiqueta de rama, su recorrido queda encendido, desde la punta hasta donde se separó, y el resto se atenúa. Se desactiva en las opciones de presentación del grafo («Resaltar la rama bajo el puntero»).</li>
+<li>El historial separa con una línea hoy, ayer, cada día de la última semana y cada mes anterior. La columna Cuándo muestra la hora, «Ayer», el día de la semana o la fecha en lugar del tiempo relativo, y la ayuda da la fecha completa.</li>
+<li>Las solicitudes abiertas muestran el estado de su CI (✓ correcta, ✕ con fallos, ● en curso) en la etiqueta de la rama del grafo y en la barra lateral. Se lee con una sola consulta y, mientras haya alguna en curso y la app esté activa, se repite cada minuto hasta 30 veces.</li>
+<li>Colores propios en tema claro y oscuro: barra, paneles, pestañas, grafo, texto y campos tienen cada uno su nivel, y el grafo lleva un degradado fijo. Los colores de Git en claro se oscurecen ligeramente para leerse sobre las nuevas superficies.</li>
+<li>La barra de herramientas muestra todas las acciones de Git, con el nombre bajo el símbolo cuando hay ancho. «Aplicar» sustituye al icono sin nombre de Pop. Si habías personalizado la barra, vuelve a su disposición por defecto.</li>
+<li>Historial, Cambios, Issues y el detalle del commit pasan al final de la fila de pestañas, y la tarjeta de la rama actual de la barra lateral sirve para cambiar de rama. Hay una fila menos sobre el grafo.</li>
+<li>«Tus cambios» se revisa sin salir del historial: el grafo sigue a la vista y los archivos y el formulario de commit aparecen en el panel derecho. El espacio Cambios se conserva como modo de revisión a toda la altura.</li>
+<li>El diff de un archivo se abre debajo del grafo. El divisor se arrastra, un botón lo amplía a toda la altura y la aplicación recuerda ambas cosas.</li>
+<li>Un repositorio limpio se abre en su commit más reciente y, al confirmar el último cambio, queda seleccionado el commit nuevo.</li>
+<li>El grafo destaca la rama actual: su línea es más gruesa y sus filas llevan una banda de color más intensa. Las demás ramas tienen una banda más suave de su propio color.</li>
+<li>Los nodos muestran al autor. Si varios commits seguidos de una rama son de la misma persona, solo el primero lleva su avatar.</li>
+<li>Los commits que aún no están en el remoto se marcan con «Por publicar».</li>
+<li>La descripción del commit aparece en gris detrás del asunto cuando hay sitio.</li>
+<li>Las etiquetas de ramas y stashes van rellenas con el color de su rama, y «Tus cambios» resume los archivos con símbolos y números.</li>
+<li>Las filas del historial son más compactas y la columna Autor empieza oculta. Se puede volver a mostrar en Ajustes › Grafo; la ayuda emergente del commit también indica autor y fecha.</li>
+</ul>
+<h3>Correcciones</h3>
+<ul>
+<li>La línea punteada ya no entra en el círculo de «Tus cambios» ni en el de los stashes, y la línea entre la etiqueta y el commit no cambia de grosor.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/tavodev/leviatan-releases/releases/download/v0.15.0/Leviatan-0.15.0.zip" length="31570711" type="application/octet-stream" sparkle:edSignature="rqd3iRiolB0ZM+Dmg5yDIp5tT+Ya5aB66xkKdSsAfdJvJadT5U9N/25lMQK0MXSzMlhkTDYdIuLRCtDKH3rtCA=="/>
+        </item>
+        <item>
             <title>0.14.0</title>
             <pubDate>Tue, 22 Dec 2026 04:34:18 +0000</pubDate>
             <sparkle:version>26</sparkle:version>
