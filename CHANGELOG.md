@@ -6,6 +6,33 @@ Los cambios relevantes de cada versión de Leviatán. El formato sigue [Keep a C
 
 ## [Sin publicar]
 
+## [0.16.0] - 2026-12-26
+
+### Novedades
+
+- `⌘F` busca en el historial sin salir del grafo: lo que coincide queda encendido y el resto se atenúa. **Commits** mira mensajes, autores y hashes; **Código** encuentra los commits que añaden o quitan un texto. Busca en todo el historial, también en lo que aún no está cargado, y respeta las ramas ocultas o aisladas. `Intro` y `⇧Intro` (o `⌘G` y `⇧⌘G`) recorren los resultados.
+- Guardar en stash solo algunos archivos: la hoja **Guardar en stash…** los lista con una casilla y el menú de cada archivo la abre con ese archivo marcado. Lo que no se elige se queda como estaba, también lo ya marcado para el commit. Funciona con archivos nuevos, borrados y renombrados.
+- Si un hook detiene un commit o un push, se muestra cuál ha sido y lo que ha escrito. **Confirmar sin hooks** o **Push sin hooks** repite la operación una sola vez con `--no-verify`.
+- **Absorber cambios…** reparte lo que has corregido entre los commits de la rama a los que pertenece, sin commits de arreglo ni rebase a mano. Antes de hacerlo muestra a qué commit va cada fragmento, y se puede dejar fuera cualquiera. Se deshace en un paso.
+- **Ramas apiladas**: el rebase mueve también las ramas intermedias, y la hoja dice cuáles y permite dejarlas. Si reescribes una rama con otras encima, un aviso ofrece **Reapilar ramas…**, que las lleva a la versión nueva y avisa de las que chocarían. **Push de la pila…** publica juntas las que cambiaron, sin pisar un remoto con commits que no tienes. La PR de una rama apilada propone como destino la de debajo.
+- Deshacer también un rebase interactivo que termina sin pausas.
+- **Me toca a mí** (`⇧⌘M` o la bandeja junto a las pestañas) reúne lo que espera algo de ti en todas tus cuentas de GitHub y GitLab, esté o no clonado el repositorio: revisiones que te piden, tus solicitudes con cambios pedidos, conflictos o CI con fallos, las que ya puedes fusionar y lo que tienes asignado. Si el repositorio está en este Mac, se abre en la app; si no, en el navegador. **Avisarme de lo nuevo** activa las notificaciones de macOS.
+
+### Interfaz
+
+- Cada archivo de «Tus cambios» aparece una sola vez, con una casilla: lo marcado entra en el próximo commit. También se marcan carpetas, bloques y líneas sueltas del diff. Las casillas son el índice de Git, así que coinciden con lo que prepares en la terminal. Sustituyen a las listas «Sin preparar» y «Preparados» y al arrastre entre ellas.
+- El espacio Cambios desaparece: todo se revisa desde Historial. El diff ocupa el centro, con los archivos al lado, y **‹ Historial** o `Escape` vuelven al grafo donde estaba. **Mostrar el grafo** los pone uno encima del otro.
+- La ventana tiene dos filas: pestañas, avisos y cuenta arriba; Historial, Issues, búsqueda y acciones de Git debajo. Push dice cuántos commits envía. Deshacer, las variantes de Pull, aplicar el último stash y Terminal pasan al menú «…». La barra ya no se personaliza.
+- Cada pull request fusionada ocupa una sola fila del historial, con un botón que muestra sus commits en su sitio. **Mostrar los commits de las pull requests fusionadas** los muestra todos.
+- El historial lleva un encabezado por día y las ramas y etiquetas van delante del título. La columna de referencias y los encabezados de columna empiezan ocultos; se recuperan en las opciones del grafo.
+- El detalle de una fusión lista los commits que trajo.
+- La barra lateral tiene texto y filas más grandes y menos niveles: una carpeta con una sola rama o un remoto único ya no añaden otro, y las secciones vacías se resumen en una línea.
+- La tarjeta de la rama actual dice en palabras cómo está respecto al remoto y ofrece **Publicar** si la rama solo existe en este Mac.
+- Los issues se filtran desde un panel con casillas: varias etiquetas y responsables a la vez, con el recuento de cada opción. Las etiquetas con prefijo (`prioridad:`, `tipo:`) tienen su propia sección.
+- La lista de issues se agrupa en secciones plegables por prioridad, otra familia de etiquetas o responsable, y se ordena también por prioridad, comentarios o título. El orden y la agrupación se recuerdan.
+- La búsqueda de issues no distingue acentos y mira también etiquetas y responsables. `Intro` abre el resultado y `⌥↑` / `⌥↓` cambian de issue desde la ficha.
+- Cada fila muestra hasta dos etiquetas y, con el clic derecho, filtra por ellas, copia el enlace o abre el issue en el navegador.
+
 ## [0.15.0] - 2026-12-22
 
 ### Interfaz
