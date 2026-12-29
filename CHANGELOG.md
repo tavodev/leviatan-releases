@@ -6,6 +6,21 @@ Los cambios relevantes de cada versión de Leviatán. El formato sigue [Keep a C
 
 ## [Sin publicar]
 
+## [0.17.0] - 2026-12-29
+
+### Interfaz
+
+- El panel de commit agrupa los archivos por carpeta: la ruta se escribe una vez, sigue a la vista al desplazarse y tiene su casilla. Cada archivo ocupa una línea con el icono de su tipo y sus líneas añadidas y quitadas.
+- Dos botones junto al filtro cambian entre carpetas y una sola lista, y la app recuerda la elección.
+- La cabecera, el mensaje y el botón del commit ocupan menos. Con un filtro, la casilla de seleccionar todo marca solo lo que se ve.
+- La barra lateral es más compacta: la rama actual ocupa una línea, las filas son más bajas y los números y las flechas comparten una columna. Carpetas, ramas, PR, etiquetas y stashes llevan su icono.
+- Cada rama local muestra el número de su PR abierta, y el filtro encuentra una PR también por su rama.
+- Las ramas remotas que no están en una carpeta empiezan resumidas, con un botón que muestra las demás.
+- El historial es más limpio: sin franjas ni degradado, el color queda en las líneas, los nodos y las etiquetas. Las filas son más bajas y el texto empieza junto al grafo, que solo se ensancha si al bajar aparecen más carriles.
+- La fecha se escribe una vez, en el primer commit de cada día, y en los demás solo la hora. Sustituye a los encabezados por día.
+- El número de la PR y «N commits» son texto sin recuadro, y las fusiones ya no llevan icono. Con un solo remoto, las etiquetas de sus ramas no repiten su nombre.
+- Los botones que solo tenían icono muestran también su nombre cuando hay espacio.
+
 ## [0.16.0] - 2026-12-26
 
 ### Novedades

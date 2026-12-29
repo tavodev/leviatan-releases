@@ -6,6 +6,28 @@
         <description>Versiones de Leviatán</description>
         <language>es</language>
         <item>
+            <title>0.17.0</title>
+            <pubDate>Tue, 29 Dec 2026 15:57:42 +0000</pubDate>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Interfaz</h3>
+<ul>
+<li>El panel de commit agrupa los archivos por carpeta: la ruta se escribe una vez, sigue a la vista al desplazarse y tiene su casilla. Cada archivo ocupa una línea con el icono de su tipo y sus líneas añadidas y quitadas.</li>
+<li>Dos botones junto al filtro cambian entre carpetas y una sola lista, y la app recuerda la elección.</li>
+<li>La cabecera, el mensaje y el botón del commit ocupan menos. Con un filtro, la casilla de seleccionar todo marca solo lo que se ve.</li>
+<li>La barra lateral es más compacta: la rama actual ocupa una línea, las filas son más bajas y los números y las flechas comparten una columna. Carpetas, ramas, PR, etiquetas y stashes llevan su icono.</li>
+<li>Cada rama local muestra el número de su PR abierta, y el filtro encuentra una PR también por su rama.</li>
+<li>Las ramas remotas que no están en una carpeta empiezan resumidas, con un botón que muestra las demás.</li>
+<li>El historial es más limpio: sin franjas ni degradado, el color queda en las líneas, los nodos y las etiquetas. Las filas son más bajas y el texto empieza junto al grafo, que solo se ensancha si al bajar aparecen más carriles.</li>
+<li>La fecha se escribe una vez, en el primer commit de cada día, y en los demás solo la hora. Sustituye a los encabezados por día.</li>
+<li>El número de la PR y «N commits» son texto sin recuadro, y las fusiones ya no llevan icono. Con un solo remoto, las etiquetas de sus ramas no repiten su nombre.</li>
+<li>Los botones que solo tenían icono muestran también su nombre cuando hay espacio.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/tavodev/leviatan-releases/releases/download/v0.17.0/Leviatan-0.17.0.zip" length="33375886" type="application/octet-stream" sparkle:edSignature="iDqC0O7WwMB8qOns+XLNTr9aSbYPAuXp6VN/7rpXx5ourM7A4vGjvgk0Tydst/xD/lDibLsF4FfuKWdMngXBBQ=="/>
+        </item>
+        <item>
             <title>0.16.0</title>
             <pubDate>Sat, 26 Dec 2026 20:10:40 +0000</pubDate>
             <sparkle:version>28</sparkle:version>
