@@ -6,6 +6,31 @@ Los cambios relevantes de cada versión de Leviatán. El formato sigue [Keep a C
 
 ## [Sin publicar]
 
+## [0.18.0] - 2026-12-30
+
+### Interfaz
+
+- El Leviatán emerge al entrar en la bienvenida y se sumerge al salir. Al abrir un repositorio solo aparece si la carga supera los 400 ms. Las ayudas muestran solo el texto.
+- Las corrientes entre el equipo y la nube indican la dirección de Push, Pull y Fetch. Al clonar, la ventana principal muestra el progreso de Git y permite cancelar.
+- El grafo muestra cómo se conectan los commits, cambian las ramas y se integran los cambios con merge, rebase y cherry-pick. Al deshacer, invierte el recorrido cuando conoce el origen.
+- En «Tus cambios», el icono del archivo viaja hacia el contador al prepararlo y vuelve al retirarlo. Los avisos de stash apilan o separan documentos y el editor de conflictos atenúa las líneas descartadas. Las animaciones respetan «Reducir movimiento».
+- La cabecera del diff vuelve a ocupar una sola fila: los nombres de los botones ya no se parten en vertical ni desalinean los iconos.
+- El detalle de un commit muestra las líneas añadidas y quitadas de cada archivo. Si a todos les pasó lo mismo, la letra de estado no se repite en cada fila.
+- Los commits repetidos por un rebase o una rama de respaldo se ven más apagados, y su ayuda dice de cuál son copia.
+- Los stashes llevan su etiqueta en el grafo también con la columna de referencias oculta.
+- «Mostrar los commits de las pull requests fusionadas» deja la barra y queda en el menú «Vista» del grafo y en «Visualización».
+- Todos los botones de la barra tienen su comando de menú: «Mostrar detalle del commit» (`⌥⌘I`), «Buscar en el grafo» (`⌘F`) e «Investigar historial». Cuentas y Git pasan al menú de la app, «Organizar repositorios…» a «Archivo» y la paleta y «Me toca a mí» a «Navegar».
+- Las carpetas de ramas se abren con un triángulo a la izquierda, como en el Finder.
+- Stash dice por qué está desactivado, y «Avisos» no muestra un cero.
+- La barra del repositorio tiene tres grupos y destaca una sola acción, con su número: Pull si hay commits por traer y, si no, Push si los hay por enviar. Antes destacaba Push aunque el remoto fuera a rechazarlo.
+- Fetch pasa a ser un botón más, con la hora del último en su ayuda. La tarjeta de la rama dice «3 por traer · 2 por enviar» en lugar de «Divergente».
+- Los avatares con iniciales son neutros y llevan el color del carril solo en el borde: una persona se ve igual en el grafo y en el detalle.
+- Menú «Repositorio» nuevo en la barra de menús, con commit, fetch, pull, push, ramas y stash. Antes estaban en «Visualización». «Nueva rama» abre la misma hoja que el botón de la barra.
+- El historial vuelve a escribir el día cuando la fila anterior es de otro, para que una hora suelta no parezca de una fecha que no es.
+- Una fusión con conflictos dice cuántos se resolvieron en lugar de mostrar la lista `# Conflicts:` de Git.
+- La rama actual al día indica cuándo se consultó el remoto por última vez.
+- «Sin etiquetas» y las demás secciones vacías de la barra lateral ya no parecen contenido de la sección anterior.
+
 ## [0.17.0] - 2026-12-29
 
 ### Interfaz

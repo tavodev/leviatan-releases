@@ -6,6 +6,38 @@
         <description>Versiones de Leviatán</description>
         <language>es</language>
         <item>
+            <title>0.18.0</title>
+            <pubDate>Wed, 30 Dec 2026 18:32:28 +0000</pubDate>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>0.18.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Interfaz</h3>
+<ul>
+<li>El Leviatán emerge al entrar en la bienvenida y se sumerge al salir. Al abrir un repositorio solo aparece si la carga supera los 400 ms. Las ayudas muestran solo el texto.</li>
+<li>Las corrientes entre el equipo y la nube indican la dirección de Push, Pull y Fetch. Al clonar, la ventana principal muestra el progreso de Git y permite cancelar.</li>
+<li>El grafo muestra cómo se conectan los commits, cambian las ramas y se integran los cambios con merge, rebase y cherry-pick. Al deshacer, invierte el recorrido cuando conoce el origen.</li>
+<li>En «Tus cambios», el icono del archivo viaja hacia el contador al prepararlo y vuelve al retirarlo. Los avisos de stash apilan o separan documentos y el editor de conflictos atenúa las líneas descartadas. Las animaciones respetan «Reducir movimiento».</li>
+<li>La cabecera del diff vuelve a ocupar una sola fila: los nombres de los botones ya no se parten en vertical ni desalinean los iconos.</li>
+<li>El detalle de un commit muestra las líneas añadidas y quitadas de cada archivo. Si a todos les pasó lo mismo, la letra de estado no se repite en cada fila.</li>
+<li>Los commits repetidos por un rebase o una rama de respaldo se ven más apagados, y su ayuda dice de cuál son copia.</li>
+<li>Los stashes llevan su etiqueta en el grafo también con la columna de referencias oculta.</li>
+<li>«Mostrar los commits de las pull requests fusionadas» deja la barra y queda en el menú «Vista» del grafo y en «Visualización».</li>
+<li>Todos los botones de la barra tienen su comando de menú: «Mostrar detalle del commit» (<code>⌥⌘I</code>), «Buscar en el grafo» (<code>⌘F</code>) e «Investigar historial». Cuentas y Git pasan al menú de la app, «Organizar repositorios…» a «Archivo» y la paleta y «Me toca a mí» a «Navegar».</li>
+<li>Las carpetas de ramas se abren con un triángulo a la izquierda, como en el Finder.</li>
+<li>Stash dice por qué está desactivado, y «Avisos» no muestra un cero.</li>
+<li>La barra del repositorio tiene tres grupos y destaca una sola acción, con su número: Pull si hay commits por traer y, si no, Push si los hay por enviar. Antes destacaba Push aunque el remoto fuera a rechazarlo.</li>
+<li>Fetch pasa a ser un botón más, con la hora del último en su ayuda. La tarjeta de la rama dice «3 por traer · 2 por enviar» en lugar de «Divergente».</li>
+<li>Los avatares con iniciales son neutros y llevan el color del carril solo en el borde: una persona se ve igual en el grafo y en el detalle.</li>
+<li>Menú «Repositorio» nuevo en la barra de menús, con commit, fetch, pull, push, ramas y stash. Antes estaban en «Visualización». «Nueva rama» abre la misma hoja que el botón de la barra.</li>
+<li>El historial vuelve a escribir el día cuando la fila anterior es de otro, para que una hora suelta no parezca de una fecha que no es.</li>
+<li>Una fusión con conflictos dice cuántos se resolvieron en lugar de mostrar la lista <code># Conflicts:</code> de Git.</li>
+<li>La rama actual al día indica cuándo se consultó el remoto por última vez.</li>
+<li>«Sin etiquetas» y las demás secciones vacías de la barra lateral ya no parecen contenido de la sección anterior.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/tavodev/leviatan-releases/releases/download/v0.18.0/Leviatan-0.18.0.zip" length="33054841" type="application/octet-stream" sparkle:edSignature="zxNu3eVYIEaowp4ZewkaCMmPreYI5BrvN4xyReTR8pzfi/H7k2mwcocCf6rkmMp8j0TDSAyWh/oQANaNMtA4Ag=="/>
+        </item>
+        <item>
             <title>0.17.0</title>
             <pubDate>Tue, 29 Dec 2026 15:57:42 +0000</pubDate>
             <sparkle:version>29</sparkle:version>
